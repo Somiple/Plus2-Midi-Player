@@ -4,5 +4,10 @@ custom synth based and it supports video exports
 
 i developed score view that looks like ssw because i'm mad at rendering midis with 0.1x speed,,
 
+Score view :
+
 ![view](imggg/scoreview_1.png)
+
+Midi Trail mode with built in editor :
+
 ![view2](imggg/midi_trail.png)
