@@ -11,3 +11,5 @@ Score view :
 Midi Trail mode with built in editor :
 
 ![view2](imggg/midi_trail.png)
+
+More: https://smp-meow.net/Plus2_Midi_Player/index.html
