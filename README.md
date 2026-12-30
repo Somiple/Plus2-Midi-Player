@@ -3,3 +3,6 @@ weird midi player written in c++ that support Score View, DAW, Audio2midi, Video
 custom synth based and it supports video exports
 
 i developed score view that looks like ssw because i'm mad at rendering midis with 0.1x speed,,
+
+![view](imggg/scoreview_1.png)
+![view2](imggg/midi_trail.png)
